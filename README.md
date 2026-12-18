@@ -1,83 +1,47 @@
-<div align="center">
+# Roimer Bautista
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:70a5fd&height=200&section=header&text=Roimer%20Bautista&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Ing.%20Sistemas%20%7C%20UNC%20%7C%20Cajamarca%2C%20Per%C3%BA&descAlignY=58&descSize=17)
+**Desarrollador Full Stack** · TypeScript · NestJS · Next.js · Supabase
+Cajamarca, Perú · Ingeniería de Sistemas (UNC) · Abierto a nuevas oportunidades
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/roimerbautista)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=vercel&logoColor=white)](https://roimerbautista.dev)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu@email.com)
+*Full Stack developer (TypeScript, NestJS, Next.js, Supabase) based in Peru, open to remote roles.*
 
-![Profile Views](https://komarev.com/ghpvc/?username=roimerbautista&color=70a5fd&style=flat-square&label=Visitas+al+perfil)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/roimer-bautista-dev) · [Portafolio](https://roimerbautista.dev)
 
 ---
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="26" /> Tech Stack
+## Lo que hago
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,postgres,docker,git,github,vscode,tailwind" />
-</div>
+- Construyo productos web de punta a punta: API, base de datos, interfaz y despliegue.
+- Backend con NestJS (Fastify, arquitectura hexagonal), colas con BullMQ y búsqueda semántica con pgvector.
+- Frontend con Next.js 15 (App Router), TanStack Query, Zustand, Tailwind CSS y shadcn/ui.
+- Datos con Supabase y Drizzle ORM; autenticación con Auth0.
+- Automatizo trabajo en la nube con agentes de IA: Muse (Meta), dots (OpenAI), Claude Duet (Anthropic) y Hermes Agent. <!-- PENDIENTE: confirmar el nombre exacto de la herramienta de OpenAI -->
 
----
+## Experiencia
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="26" /> Proyectos Destacados
+- **JobMatch Perú · Efecto Eureka S.A.C.** (mar.–nov. 2026): construí solo la primera versión de una plataforma de reclutamiento con IA, incluido el despliegue. El código es privado de la empresa.
+- **App2grow** (jun.–oct. 2026, remoto): implementé el lado B2B de la plataforma.
+- **Tu Abogado Ya** (dic. 2025–mar. 2026): llevé una base existente hasta su versión 1.
 
-| Proyecto | Descripción | Stack | Demo |
-|---|---|---|---|
-| [**PortafolioProfesional**](https://github.com/roimerbautista/PortafolioProfesional) | Portfolio personal como desarrollador | TypeScript, React | [Ver →](https://roimerbautista.dev) |
-| [**sothara**](https://github.com/roimerbautista/sothara) | Calidad del aire con datos reales de la NASA | TypeScript, NASA API | En vivo |
-| [**incapurple**](https://github.com/roimerbautista/incapurple) | Solución tecnológica innovadora | TypeScript | Ver repo |
-| [**ElTodoProgramador**](https://github.com/roimerbautista/ElTodoProgramador) | Gestor de tareas para devs | TypeScript | Ver repo |
+## Logros
 
----
+- **1.er lugar en NASA Space Apps Challenge 2026, sede Cajamarca**, con el equipo Sothara y [Mission Architect](https://mission-architect-nine.vercel.app/) (reto *Space Mission Design Game*). Nominados a la etapa global. Me encargué de la base de datos y del modelado 3D.
+- Participante en NASA Space Apps Challenge 2025 con [AeroSense](https://github.com/roimerbautista/sothara).
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="26" /> GitHub Stats
+## Proyectos destacados
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=roimerbautista&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=roimerbautista&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="160" />
-</div>
+| Proyecto | Qué es | Stack |
+|---|---|---|
+| [Mission Architect](https://mission-architect-nine.vercel.app/) · [demo en video](https://youtu.be/_6jqpQ66xkE) | Simulador cooperativo en 3D para diseñar y operar misiones a la Luna, Marte y Júpiter. NASA Space Apps 2026, 1.er lugar en Cajamarca. Mi parte: base de datos y modelado 3D. | React, TypeScript, Babylon.js, Supabase, Blender |
+| [AeroSense](https://github.com/roimerbautista/sothara) | Pronóstico de calidad del aire con datos satelitales TEMPO de NASA y alertas de salud. NASA Space Apps 2025. | React, TypeScript, Node.js |
+| [TikTok Racing Marathon](https://github.com/roimerbautista/tiktok-juegos) | Juego para TikTok LIVE: los espectadores impulsan a su país con likes y regalos en tiempo real. | Node.js, WebSockets |
+<!-- Al hacer públicos, añadir (y enlazar Mission Architect a su repo cuando el equipo dé el OK):
+| [live3D](https://github.com/roimerbautista/live3D) | Mundo 2D en vivo para TikTok LIVE: quien comenta aparece en la ciudad y conversa al aire. | Colyseus, Phaser, TypeScript |
+| [Friend Zone Games](https://github.com/roimerbautista/juegos) | Plataforma de 6 juegos multijugador en tiempo real para 5 a 8 personas. | Next.js, Supabase, Framer Motion |
+-->
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=roimerbautista&theme=tokyonight&hide_border=true&locale=es" />
-</div>
+## Tecnologías
 
----
-
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Light%20bulb/3D/light_bulb_3d.png" width="26" /> Actualmente aprendiendo
-
-```yaml
-aprendiendo:
-  - embeddings:         "Representaciones vectoriales para búsqueda semántica"
-  - RAG:                "Retrieval Augmented Generation con LLMs"
-  - prompt_engineering: "Diseño de prompts y fine-tuning de modelos"
-  - sistemas:           "Rust para performance · Go para concurrencia"
-meta_2026:
-  - "Construir una app con IA integrada end-to-end"
-  - "Contribuir a proyectos open source de ML/AI"
-  - "Conseguir mi primer empleo como desarrollador"
-```
-
----
-
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Trophy/3D/trophy_3d.png" width="26" /> Logros
-
-<div align="center">
-
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="24"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="24"/> | <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Graduation%20cap/3D/graduation_cap_3d.png" width="24"/> |
-|:---:|:---:|:---:|
-| **968+ contribuciones** en el último año | **48 repositorios** públicos | Estudiante activo **Ing. Sistemas · UNC** |
-
-</div>
-
----
-
-<div align="center">
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,100:0d1117&height=100&section=footer)
-
-*"La programación no es solo escribir código, es resolver problemas reales con creatividad."*
-
-⭐ Si algún proyecto te fue útil, ¡un star siempre se agradece!
-
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,nestjs,nextjs,react,nodejs,supabase,postgres,tailwind,python,docker,git" alt="TypeScript, NestJS, Next.js, React, Node.js, Supabase, PostgreSQL, Tailwind, Python, Docker, Git" />
+</p>
