@@ -25,17 +25,17 @@ Cajamarca, Perú · Ingeniería de Sistemas (UNC) · Abierto a nuevas oportunida
 
 ## Logros
 
-- **1.er lugar en NASA Space Apps Challenge 2026, sede Cajamarca**, con el equipo Sothara, y nominados a la etapa global.
+- **1.er lugar en NASA Space Apps Challenge 2026, sede Cajamarca**, con el equipo Sothara y [Mission Architect](https://mission-architect-nine.vercel.app/) (reto *Space Mission Design Game*). Nominados a la etapa global. Me encargué de la base de datos y del modelado 3D.
 - Participante en NASA Space Apps Challenge 2025 con [AeroSense](https://github.com/roimerbautista/sothara).
 
 ## Proyectos destacados
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
+| [Mission Architect](https://mission-architect-nine.vercel.app/) · [demo en video](https://youtu.be/_6jqpQ66xkE) | Simulador cooperativo en 3D para diseñar y operar misiones a la Luna, Marte y Júpiter. NASA Space Apps 2026, 1.er lugar en Cajamarca. Mi parte: base de datos y modelado 3D. | React, TypeScript, Babylon.js, Supabase, Blender |
 | [AeroSense](https://github.com/roimerbautista/sothara) | Pronóstico de calidad del aire con datos satelitales TEMPO de NASA y alertas de salud. NASA Space Apps 2025. | React, TypeScript, Node.js |
 | [TikTok Racing Marathon](https://github.com/roimerbautista/tiktok-juegos) | Juego para TikTok LIVE: los espectadores impulsan a su país con likes y regalos en tiempo real. | Node.js, WebSockets |
-<!-- Al hacer públicos, añadir:
-| [Mission Architect](https://github.com/roimerbautista/MissionArchitect) | Juego educativo de misiones espaciales en 3D, cooperativo. NASA Space Apps 2026. | React, TypeScript, Zustand, Babylon.js |
+<!-- Al hacer públicos, añadir (y enlazar Mission Architect a su repo cuando el equipo dé el OK):
 | [live3D](https://github.com/roimerbautista/live3D) | Mundo 2D en vivo para TikTok LIVE: quien comenta aparece en la ciudad y conversa al aire. | Colyseus, Phaser, TypeScript |
 | [Friend Zone Games](https://github.com/roimerbautista/juegos) | Plataforma de 6 juegos multijugador en tiempo real para 5 a 8 personas. | Next.js, Supabase, Framer Motion |
 -->
